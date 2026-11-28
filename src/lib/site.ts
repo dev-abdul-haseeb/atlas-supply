@@ -1,6 +1,6 @@
 export const SITE_NAME = "Atlas Supply Co.";
 // Placeholder domain — replace with the real one before deploying (used for canonicals, sitemap, OG).
-export const SITE_URL = "https://www.atlassupply.example";
+export const SITE_URL = "https://atlas-supply-iota.vercel.app/";
 export const SITE_DESCRIPTION =
   "Lightweight, repairable outdoor gear since 1974. Tents, packs, sleep systems and camp kitchen — field-tested, guaranteed for life, with a 30-night trial.";
 export const CONTACT_EMAIL = "basecamp@atlassupply.example";
